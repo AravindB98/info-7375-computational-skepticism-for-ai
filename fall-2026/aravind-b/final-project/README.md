@@ -8,7 +8,7 @@ Problem and intended audience: A security scanner prints findings with a CWE, an
 
 - Repository: https://github.com/AravindB98/CodeSentinel-v3 (private; `nikbearbrown` invited as a collaborator with read access)
 - Pull requests (merged with merge commits): https://github.com/AravindB98/CodeSentinel-v3/pulls?q=is%3Apr+is%3Amerged
-- Final commit hash: `a3dc66be7e456b089ea602525ca3b331fc86bdc0`
+- Final commit hash: `ae0e9cd5d7e6948273adb634b39d4ea7861dec80`
 - Portfolio piece: https://aravindb98.github.io/codesentinelv3-website/#case-study
 - Explainer video: https://aravindb98.github.io/codesentinelv3-website/#video (also `docs/video/CodeSentinel_Explainer.mp4` in the repository)
 
